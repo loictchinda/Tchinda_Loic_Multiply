@@ -1,0 +1,39 @@
+# Dossiers générés automatiquement par Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Fichiers générés par Visual Studio et Rider
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Fichiers de build et de crash
+*.apk
+*.aab
+*.unityproj
+sysinfo.txt
+crashlytics-build.properties
+
+# Système
+.DS_Store
+Thumbs.db
